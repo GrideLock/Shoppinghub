@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+     <!-----------Header------------>
+    <header class="header">
+        <a href="#" class="logo"><i class='bx bx-shopping-bag'></i>Shop<span>Hub</span></a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+            <i class='bx bx-menu'></i>
+            <i class='bx bx-x'></i>
+        </button>
+        <nav class="navbar" id="navbar">
+            <ul>
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#category" class="nav-link">Category</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="search-product">
+        <input type="text" placeholder="Search products" id="search-item">
+        <i class='bx bx-search'></i>
+        </div>
+        <div class="dark-mode">
+            <i class='bx bxs-moon' ></i>
+            <i class='bx bxs-sun' ></i>
+        </div>
+        <div class="shopping-list" id="shopping-list">
+            <i class='bx bx-cart' ></i><span>3</span>
+            <div class="cart-money">
+                <span id="total-in-cart">$129.97</span>
+            </div>
+        </div>
+    </header>
+
+    <!-----------Home section------------>
+    <section id="home" class="home">
+        <div class="search-product2">
+            <input type="text" id="product-search" placeholder="Search products...">
+            <i class='bx bx-search' id="select-input"></i>
+            <select id="all-category">
+                <option value="all">All Category</option>
+                <option value="electronics">Eletronics</option>
+                <option value="fashion">Fashion</option>
+                <option value="bags">Bag</option>
+                <option value="beauty">Beauty</option>
+                <option value="home">Home</option>
+            </select>
+        
+        </div>
+        <div class="home-layout">
+            <div class="container">
+                <article class="container-grid">
+                <div class="like-icon">
+                <img src="wireless headphones product.jpg" alt="wireless-headphones">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="electronics">Electronics</span>
+                    <h3>Wireless Headphones</h3>
+                    <p>Premium sound with noise cancellation.</p>
+                    <h3 class="item-cost">$59.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                </div>
+                </article>
+                <article class="container-grid">
+                    <div class="like-icon">
+                    <img src="smart watch isolated.jpg" alt="smart watch">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="electronics">Electronics</span>
+                    <h3>Smart Watch</h3>
+                    <p>Track your fitness and stay connected.</p>
+                    <h3 class="item-cost">$49.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                    </div>
+                </article>
+                <article class="container-grid">
+                    <div class="like-icon">
+                    <img src="white sneakers.jpg" alt="sneakers">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="fashion">Fashion</span>
+                    <h3>Classic Sneakers</h3>
+                    <p>Confortable and stylish sneakers for everyday wear.</p>
+                    <h3 class="item-cost">$39.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                    </div>
+                </article>
+                <article class="container-grid">
+                    <div class="like-icon">
+                    <img src="backpack product photo.jpg" alt="Backpack">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="bags">Bags</span>
+                    <h3>Travel Backpack</h3>
+                    <p>Spacious and durable backpack for travel.</p>
+                    <h3 class="item-cost">$49.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                    </div>
+                </article>
+                <article class="container-grid">
+                    <div class="like-icon">
+                    <img src="Sunglasses.jpg" alt="sunglasses">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="accessories">Accessories</span>
+                    <h3>Sunglasses</h3>
+                    <p>UV protection stylish sunglasses.</p>
+                    <h3 class="item-cost">$19.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                    </div>
+                </article>
+                <article class="container-grid">
+                    <div class="like-icon">
+                    <img src="Indoor plant.jpg" alt="indoor-plant">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="home-item">Home</span>
+                    <h3>Indoor Plant</h3>
+                    <p>Bring life to your space with greenery.</p>
+                    <h3 class="item-cost">$59.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                    </div>
+                </article>
+                <article class="container-grid">
+                    <div class="like-icon">
+                    <img src="perfume bottle minimal.jpg" alt="perfume">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="beauty">Beauty</span>
+                    <h3>Perfume</h3>
+                    <p>Long lasting fragrance for men.</p>
+                    <h3 class="item-cost">$24.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                    </div>
+                </article>
+                <article class="container-grid">
+                    <div class="like-icon">
+                    <img src="camera product photography.jpg" alt="camera">
+                <i class='bx bx-heart' ></i>
+                </div>
+                <div class="grid-info">
+                    <span class="category" id="electronics">Electronics</span>
+                    <h3>Camera</h3>
+                    <p>Capture moments in stunning quality.</p>
+                    <h3 class="item-cost">$89.99</h3>
+                    <a href="#shop"><i class='bx bx-cart' ></i> Add to Cart</a>
+                    </div>
+                </article>
+            </div>            
+            <div class="cart-checkout">
+                <h4>Your cart <span>(3)</span></h4>
+                <div class="cart-card">
+                    <div class="cart-img">
+                        <img src="smart watch isolated.jpg" alt="">
+                    </div>
+                    <div class="cart-info">
+                        <h3>Smart Watch</h3>
+                        <p class="item-cost">$49.99</p>
+                        <div class="quantity-selector">
+                            <i class='bx bx-minus' ></i>
+                            <span class="quantity">1</span>
+                            <i class='bx bx-plus' ></i>
+                        </div>
+                    </div>
+                    <div class="cart-actions">
+                        <i class='bx bx-trash delete-item'></i>
+                        <h3 class="total-price">$49.99</h3>
+                    </div>
+                </div>
+
+                <div class="cart-card">
+                    <div class="cart-img">
+                        <img src="wireless headphones product.jpg" alt="">
+                    </div>
+                    <div class="cart-info">
+                        <h3>Wireless Headphones</h3>
+                        <p class="item-cost">$59.99</p>
+                        <div class="quantity-selector">
+                            <i class='bx bx-minus' ></i>
+                            <span class="quantity">1</span>
+                            <i class='bx bx-plus' ></i>
+                        </div>
+                    </div>
+                    <div class="cart-actions">
+                        <i class='bx bx-trash delete-item'></i>
+                        <h3 class="total-price">$59.99</h3>
+                    </div>
+                </div>
+
+                <div class="cart-card">
+                    <div class="cart-img">
+                        <img src="white sneakers.jpg" alt="">
+                    </div>
+                    <div class="cart-info">
+                        <h3>Classic Sneakers</h3>
+                        <p class="item-cost">$39.99</p>
+                        <div class="quantity-selector">
+                            <i class='bx bx-minus' ></i>
+                            <span class="quantity">1</span>
+                            <i class='bx bx-plus' ></i>
+                        </div>
+                    </div>
+                    <div class="cart-actions">
+                        <i class='bx bx-trash delete-item'></i>
+                        <h3 class="total-price">$39.99</h3>
+                    </div>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-summary">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">$149.97</span>
+                    </div>
+                    <button type="button" class="checkout-btn">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-----------Shop section------------>
+    <section id="shop" class="shop">
+
+    </section>
+
+     <!-----------Category section------------>
+    <section id="category" class="category">
+
+    </section>
+
+     <!-----------About section------------>
+    <section id="about" class="about">
+
+    </section>
+
+     <!-----------contact section------------>
+    <section id="contact" class="contact">
+
+    </section>
+    <script src="./app.js" defer></script>
+</body>
+</html>
